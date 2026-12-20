@@ -12,14 +12,14 @@
 
 #include "ft_printf.h"
 
-int ft_putptr(void *ptr)
+int	ft_putptr(void *ptr)
 {
-    int count;
+	int	count;
 
-    if (ptr == NULL)
-        return (write(1, "(nil)", 5));
-    count = 0;
-    count += ft_putstr("0x");
-    count += ft_putnbr_hex((unsigned long)ptr, 'x');
-    return (count);
+	if (ptr == NULL)
+		return (write(1, "(nil)", 5));
+	count = 0;
+	count += ft_putstr("0x");
+	count += ft_putnbr_hex((unsigned long)ptr, 'x');
+	return (count);
 }
