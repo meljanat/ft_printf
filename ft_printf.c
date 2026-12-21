@@ -6,7 +6,7 @@
 /*   By: mel-jana <mel-jana@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 14:21:45 by mel-jana          #+#    #+#             */
-/*   Updated: 2026/12/20 14:41:50 by mel-jana         ###   ########.fr       */
+/*   Updated: 2026/12/20 15:03:39 by mel-jana         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,6 +25,8 @@ int	ft_printf(const char *format, ...)
 	{
 		if (format[i] == '%')
 		{
+            if (format[i + 1] == '\0')
+                break;
 			handle_format(&args, format[i + 1], &count);
 			i++;
 		}
